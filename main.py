@@ -7,7 +7,7 @@ entry.txt UTF-8, 1 to 180 characters, one line.
 
 import os
 
-ENTRY = 'Whisk the seasoning into hot sesame oil with garlic, toss in the noodles, then crown with a jammy egg, chili crisp and scallions: glossy, fiery, restaurant-rich in 4 minutes.'
+ENTRY = 'Bloom the seasoning in hot sesame oil and garlic, toss the noodles through it, then crown with a jammy egg, chili crisp and scallions: glossy, fiery, restaurant-rich in 4 minutes.'
 LIMIT = 180
 
 
